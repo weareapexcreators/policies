@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — DocAI Scanner | Apex Creators</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --surface-alt: #eff2f8;
+      --text: #111827;
+      --muted: #475569;
+      --primary: #0b2e7a;
+      --accent: #0f766e;
+      --accent-bg: #ecfdf5;
+      --accent-border: #a7f3d0;
+      --border: #d7dee9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b101b;
+        --surface: #121927;
+        --surface-alt: #182032;
+        --text: #e5eaf5;
+        --muted: #b2bdd0;
+        --primary: #adc6ff;
+        --accent: #5eead4;
+        --accent-bg: #0d2b28;
+        --accent-border: #1e5e56;
+        --border: #2e3b56;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+    }
+    @media (max-width: 600px) {
+      main { padding: 24px 18px; }
+      h1 { font-size: 1.55rem; }
+    }
+    .brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-weight: 600;
+      font-size: 0.78rem;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; color: var(--primary); line-height: 1.25; }
+    h2 {
+      margin: 30px 0 10px;
+      font-size: 1.2rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    h3 { margin: 18px 0 6px; font-size: 1.02rem; }
+    p, li { color: var(--text); }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 18px 0 8px;
+    }
+    .summary-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.92rem;
+    }
+    .summary-card strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--primary);
+    }
+    .notice {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+    .toc {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 20px;
+      margin: 18px 0;
+      font-size: 0.92rem;
+    }
+    .toc strong { display: block; margin-bottom: 6px; color: var(--primary); }
+    .toc ol { margin: 0; padding-left: 18px; columns: 2; column-gap: 24px; }
+    @media (max-width: 600px) { .toc ol { columns: 1; } }
+    .toc li { margin-bottom: 4px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-alt);
+      color: var(--primary);
+      font-weight: 600;
+    }
+    code {
+      background: var(--surface-alt);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul, ol { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .nav-links { margin-top: 20px; font-size: 0.9rem; color: var(--muted); }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      main { border: none; border-radius: 0; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand-bar">
+      <span><strong>Apex Creators</strong> &middot; Legal Documentation</span>
+      <span class="badge">On-Device First &middot; Zero Tracking</span>
+    </div>
+
+    <h1>Privacy Policy for DocAI Scanner</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> December 19, 2026 &nbsp;|&nbsp;
+      <strong>Last Updated:</strong> December 19, 2026 &nbsp;|&nbsp;
+      <strong>App Version:</strong> 26.12.1<br />
+      <strong>Package ID:</strong> <code>com.ApexCreator.localaiscanner</code> &nbsp;|&nbsp;
+      <strong>Developer:</strong> Apex Creators<br />
+      <strong>Support &amp; Privacy Email:</strong> <a href="mailto:info@apexcreators.co.in">info@apexcreators.co.in</a> &nbsp;|&nbsp;
+      <strong>Website:</strong> <a href="https://apexcreators.co.in" target="_blank" rel="noopener">https://apexcreators.co.in</a>
+    </div>
+
+    <div class="summary-grid">
+      <div class="summary-card">
+        <strong>100% On-Device Processing</strong>
+        Scanning, OCR, SQLite search, PDF tools, and local AI inference run directly on your device.
+      </div>
+      <div class="summary-card">
+        <strong>No Accounts or Cloud Uploads</strong>
+        We do not require sign-in and never upload your documents, images, or OCR text to our servers.
+      </div>
+      <div class="summary-card">
+        <strong>No Ads or Analytics SDKs</strong>
+        Zero advertising networks, zero behavioral tracking, and zero third-party analytics SDKs.
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="Table of Contents">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#overview">Overview &amp; Scope</a></li>
+        <li><a href="#not-collected">Information We Do Not Collect</a></li>
+        <li><a href="#local-data">Data Processed &amp; Stored Locally</a></li>
+        <li><a href="#network">Network Requests &amp; Model Downloads</a></li>
+        <li><a href="#permissions">Device Permissions</a></li>
+        <li><a href="#third-parties">Third-Party Services &amp; Sharing</a></li>
+        <li><a href="#retention">Data Retention, Backups &amp; Deletion</a></li>
+        <li><a href="#children">Children's Privacy &amp; Child Safety</a></li>
+        <li><a href="#europe">EEA, UK &amp; Switzerland (GDPR)</a></li>
+        <li><a href="#us-rights">United States Privacy Rights (CCPA/CPRA)</a></li>
+        <li><a href="#india">India (DPDP Act, 2023)</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#ai-content">AI-Generated Content Notice</a></li>
+        <li><a href="#changes">Changes to This Privacy Policy</a></li>
+        <li><a href="#contact">Contact &amp; Grievance Officer</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="overview">1. Overview &amp; Scope</h2>
+    <p>Apex Creators ("we", "our", or "us") developed <strong>DocAI Scanner</strong> (package name <code>com.ApexCreator.localaiscanner</code>) as an offline-first document scanner, OCR utility, PDF workflow tool, and optional on-device AI document assistant. This Privacy Policy explains how DocAI Scanner handles information in compliance with Google Play Store policies (including Data Safety, Families/Child Safety, and AI-Generated Content policies) and applicable global privacy laws, including the EU/UK GDPR, US state privacy laws (such as CCPA/CPRA), COPPA, and India's Digital Personal Data Protection Act, 2023 (DPDP Act).</p>
+
+    <h2 id="not-collected">2. Information We Do Not Collect</h2>
+    <p>DocAI Scanner is architected so that Apex Creators does not operate backend servers that store your documents or personal data. Specifically, we do <strong>not</strong> collect:</p>
+    <ul>
+      <li><strong>No Account or Identity Data:</strong> No registration, login, name, phone number, email address, or profile is required to use the app.</li>
+      <li><strong>No Document Content:</strong> Scanned images, imported PDFs, extracted OCR text, document titles, tags, search queries, AI prompts, and AI-generated responses never leave your device unless you explicitly export or share them.</li>
+      <li><strong>No Analytics or Crash-Reporting SDKs:</strong> DocAI Scanner does not include third-party analytics, telemetry, session replay, or crash-reporting SDKs. (If you opt in to Android system diagnostics, Google Play may provide anonymized, aggregated crash/vital reports to developers via Google Play Console.)</li>
+      <li><strong>No Advertising or Tracking:</strong> There are no ad SDKs, no Advertising ID (<code>AD_ID</code>) collection, no device fingerprinting, and no cross-app or cross-site tracking.</li>
+      <li><strong>No Location, Contacts, or Microphone Data:</strong> The app does not access GPS/location, contacts, call logs, SMS, or the microphone.</li>
+    </ul>
+
+    <h2 id="local-data">3. Data Processed &amp; Stored Locally on Your Device</h2>
+    <p>All user content stays inside your device's app-private storage (sandboxed by the operating system) and is processed strictly on-device:</p>
+    <ul>
+      <li><strong>Scanned &amp; Imported Documents:</strong> Original captures, cropped/rotated images, and generated/compressed PDF files created via VisionCamera, <code>expo-image-manipulator</code>, <code>pdf-lib</code>, and native PDF rendering.</li>
+      <li><strong>On-Device OCR Text:</strong> Text recognized locally using Google ML Kit (<code>react-native-vision-camera-ocr-plus</code>) across Latin, Devanagari, Chinese, Japanese, and Korean scripts. Processing occurs locally without sending images to cloud OCR servers.</li>
+      <li><strong>Local Database &amp; Full-Text Search:</strong> Document metadata, tags, page references, OCR text, and search indexes stored in an on-device SQLite FTS5 database (<code>local_scanner.db</code>).</li>
+      <li><strong>App Preferences:</strong> Selected UI theme, font family, last active AI model name, and AI context window size stored locally using key-value storage (<code>expo-sqlite/kv-store</code>).</li>
+      <li><strong>Optional On-Device AI Models:</strong> Quantized <code>.gguf</code> model files that you choose to download or import for local inference via <code>llama.rn</code> (<code>llama.cpp</code>).</li>
+      <li><strong>Temporary Cache:</strong> Intermediate processing and export files stored in the app's cache directory, which can be cleared at any time in <strong>Settings &rarr; Clear Temporary Cache</strong>.</li>
+    </ul>
+
+    <h2 id="network">4. Network Requests &amp; Optional AI Model Downloads</h2>
+    <div class="notice">
+      <strong>Important Transparency Disclosure:</strong> Core features—camera scanning, cropping, OCR, SQLite search, PDF generation, PDF workflows, and AI inference—operate fully offline without network access. However, DocAI Scanner requests the <code>INTERNET</code> permission solely for the following user-initiated actions:
+    </div>
+    <ul>
+      <li><strong>Optional AI Model Downloads:</strong> Only when you explicitly tap <em>Download</em> in the Model Manager, the app opens an HTTPS connection to <strong>Hugging Face</strong> (<code>huggingface.co</code>) to download a curated <code>.gguf</code> model file (such as MiniCPM-OCR 1.0, Surya OCR 2, or Qwen3 0.6B). No scanned documents, OCR text, or personal identifiers are included in that request. However, as with any standard HTTPS request on the internet, the third-party model host (Hugging Face and its CDN infrastructure) may receive standard connection metadata such as your IP address, request timestamp, and generic app User-Agent header (e.g., <code>LocalAIScanner/26.11 (Android)</code>). That request is governed by Hugging Face's privacy policy.</li>
+      <li><strong>Support Email &amp; External Links:</strong> Tapping <em>Report a Bug</em> or a link inside document text opens your device's default email client or web browser outside the app.</li>
+    </ul>
+    <p><strong>Google Play Data Safety Note:</strong> Because user documents and data are processed strictly on-device and are never transmitted off-device by the app for developer collection or sharing, DocAI Scanner declares <em>No data collected</em> and <em>No data shared</em> under Google Play's on-device processing guidelines.</p>
+
+    <h2 id="permissions">5. Device Permissions</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Purpose</th>
+          <th>When Used / Control</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>CAMERA</code></td>
+          <td>Capture photos of physical documents for scanning and OCR.</td>
+          <td>Requested at runtime only when you open the scanner. Images stay on-device.</td>
+        </tr>
+        <tr>
+          <td><code>INTERNET</code></td>
+          <td>Download optional <code>.gguf</code> AI models from Hugging Face over HTTPS.</td>
+          <td>Only when you explicitly initiate a model download in the Model Manager.</td>
+        </tr>
+        <tr>
+          <td><code>VIBRATE</code></td>
+          <td>Optional tactile/haptic feedback during user interactions.</td>
+          <td>Controlled by your device sound and haptics settings.</td>
+        </tr>
+        <tr>
+          <td><code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code> (<code>maxSdkVersion="32"</code>)</td>
+          <td>Legacy file access compatibility on Android 12L and older only.</td>
+          <td>On Android 13+, DocAI Scanner uses the System Document Picker (SAF) for per-file access. We do <strong>not</strong> declare <code>READ_MEDIA_IMAGES</code> or <code>MANAGE_EXTERNAL_STORAGE</code>.</td>
+        </tr>
+        <tr>
+          <td><code>SYSTEM_ALERT_WINDOW</code></td>
+          <td>Not used.</td>
+          <td>Explicitly removed/blocked from the release Android manifest.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 id="third-parties">6. Third-Party Services &amp; Data Sharing</h2>
+    <p>We do <strong>not</strong> sell, rent, trade, or share personal information with third parties for marketing, advertising, or analytics.</p>
+    <p>Data leaves the app's private storage only in these limited user-directed situations:</p>
+    <ul>
+      <li><strong>Android Native Share Sheet / File Export:</strong> When you tap Share or Export (PDF, text, image, or backup archive), the selected file is passed directly to the app or destination you choose.</li>
+      <li><strong>Hugging Face (Model Host):</strong> Only if you initiate a model download (see Section 4). See <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">Hugging Face Privacy Policy</a>.</li>
+      <li><strong>Google ML Kit (On-Device):</strong> Used locally for text recognition. No document images or text are sent to Google cloud services by the app.</li>
+      <li><strong>Direct Support Emails:</strong> If you email <a href="mailto:info@apexcreators.co.in">info@apexcreators.co.in</a>, we receive your email address and message solely to respond to your request or feedback.</li>
+    </ul>
+
+    <h2 id="retention">7. Data Retention, Backups &amp; Deletion</h2>
+    <ul>
+      <li><strong>Local Documents &amp; Models:</strong> Retained strictly on your device for as long as you keep them. You can delete individual documents, delete downloaded AI models in the Model Manager, or clear temporary files in <strong>Settings &rarr; Clear Temporary Cache</strong>.</li>
+      <li><strong>Complete Deletion:</strong> To permanently erase all local app data (scans, OCR database, preferences, and models), go to <strong>Android Settings &rarr; Apps &rarr; DocAI Scanner &rarr; Storage &rarr; Clear storage</strong>, or uninstall the app.</li>
+      <li><strong>User-Initiated Backups:</strong> You can export a self-contained JSON/NDJSON backup archive of your documents, images, and OCR text (excluding AI models) from Settings. Backups are unencrypted unless you store them in an encrypted destination; you are responsible for securing any backup files you export.</li>
+      <li><strong>Android System Auto Backup:</strong> The app enables standard Android system backup (<code>allowBackup="true"</code>). Depending on your Android settings, the operating system may back up app data to your personal Google Drive account under Google's privacy policy. Apex Creators cannot access your Google Drive backups.</li>
+      <li><strong>Support Communications:</strong> Emails sent to <a href="mailto:info@apexcreators.co.in">info@apexcreators.co.in</a> are retained only as long as reasonably necessary to resolve your inquiry or comply with legal obligations, and will be deleted upon request.</li>
+    </ul>
+
+    <h2 id="children">8. Children's Privacy &amp; Child Safety</h2>
+    <p>DocAI Scanner is a general-audience productivity utility and is <strong>not directed at children under 13</strong> (or under 16 / the applicable age of digital consent in your country, such as under 16 in certain EEA member states or under 18 under India's DPDP Act without parental consent).</p>
+    <ul>
+      <li>In compliance with the <strong>Google Play Families &amp; Child Safety policies</strong> and the U.S. <strong>Children's Online Privacy Protection Act (COPPA)</strong>, we do not knowingly collect, solicit, or process personal information from children.</li>
+      <li>The app contains no advertising, no social/chat features between users, no user-generated public content feeds, and no tracking or profiling of any user regardless of age.</li>
+      <li>If you are a parent or guardian and believe a child has voluntarily sent personal information to us (for example, via email), please contact <a href="mailto:info@apexcreators.co.in">info@apexcreators.co.in</a> and we will promptly delete it.</li>
+    </ul>
+
+    <h2 id="europe">9. European Economic Area (EEA), UK &amp; Switzerland Privacy Rights (GDPR)</h2>
+    <p>Under the General Data Protection Regulation (GDPR), UK GDPR, and Swiss Federal Act on Data Protection (FADP):</p>
+    <ul>
+      <li><strong>Role &amp; On-Device Processing:</strong> For documents and data stored strictly on your device, Apex Creators does not receive, access, or control that data on our servers. You maintain direct control over your files.</li>
+      <li><strong>Legal Basis for Support Communications:</strong> If you voluntarily contact us by email, we process your email address and inquiry based on your consent and our legitimate interest in providing customer support (GDPR Art. 6(1)(a) and 6(1)(f)).</li>
+      <li><strong>International Data Transfers:</strong> When you initiate an optional model download from Hugging Face, your connection is handled by Hugging Face's global CDN infrastructure under its own privacy safeguards and terms.</li>
+      <li><strong>Your Rights:</strong> To the extent we hold any personal data about you (such as support emails), you have the right to request <strong>access</strong>, <strong>rectification</strong>, <strong>erasure</strong> ("right to be forgotten"), <strong>restriction of processing</strong>, <strong>data portability</strong>, to <strong>object</strong> to processing, and to <strong>withdraw consent</strong> at any time without affecting prior lawful processing. You may exercise these rights by emailing <a href="mailto:info@apexcreators.co.in">info@apexcreators.co.in</a>. You also have the right to lodge a complaint with your local Data Protection Authority (such as an EU supervisory authority, the UK ICO, or the Swiss FDPIC).</li>
+    </ul>
+
+    <h2 id="us-rights">10. United States Privacy Rights (CCPA/CPRA &amp; State Laws)</h2>
+    <p>For residents of California and other U.S. states with comprehensive consumer privacy laws (such as Virginia, Colorado, Connecticut, Utah, and Texas):</p>
+    <ul>
+      <li>We do <strong>not</strong> "sell" or "share" (for cross-context behavioral advertising) any personal information.</li>
+      <li>We do <strong>not</strong> collect or process sensitive personal information, precise geolocation, or biometric identifiers on our servers.</li>
+      <li>We do <strong>not</strong> discriminate against users for exercising privacy rights.</li>
+      <li>If you have emailed us for support and wish to access or delete that correspondence, contact <a href="mailto:info@apexcreators.co.in">info@apexcreators.co.in</a>. We will respond within statutory timelines.</li>
+    </ul>
+
+    <h2 id="india">11. India Privacy Rights (DPDP Act, 2023)</h2>
+    <p>Apex Creators operates from India. In accordance with the <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong> and the Information Technology Rules, you have the right to access information about personal data processed by us (if any, such as support emails), request correction or erasure, withdraw consent, and seek grievance redressal. Please contact our Grievance Officer listed in Section 15.</p>
+
+    <h2 id="security">12. Security</h2>
+    <p>All optional model downloads use HTTPS/TLS encryption in transit. Local document files and the SQLite database reside within Android's application sandbox, protected by the operating system's standard isolation and device encryption (when enabled on your device). Because no method of electronic storage or transmission is 100% immune to risk, we recommend keeping your device operating system updated and using a screen lock.</p>
+
+    <h2 id="ai-content">13. AI-Generated Content Notice</h2>
+    <p>DocAI Scanner's optional AI assistant generates summaries, extracted details, and answers locally on your device based on OCR text from your documents. AI outputs may contain inaccuracies or omissions and depend on scan and OCR quality. Do not rely on AI output as medical, legal, financial, or other professional advice. To report an inaccurate, harmful, or offensive AI response, please email <a href="mailto:info@apexcreators.co.in">info@apexcreators.co.in</a> (no document data is attached automatically; include only what you choose to share).</p>
+
+    <h2 id="changes">14. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect app updates, new features, or legal requirements. When we make changes, we will update the "Last Updated" date at the top of this page. Continued use of DocAI Scanner after updates are published indicates acceptance of the revised Privacy Policy.</p>
+
+    <h2 id="contact">15. Contact Us &amp; Grievance Officer</h2>
+    <p>If you have questions about this Privacy Policy, data requests, or grievances, please contact:</p>
+    <p>
+      <strong>Apex Creators</strong> (Grievance Officer / Privacy Contact)<br />
+      Email: <a href="mailto:info@apexcreators.co.in">info@apexcreators.co.in</a><br />
+      Website: <a href="https://apexcreators.co.in" target="_blank" rel="noopener">https://apexcreators.co.in</a><br />
+      App: DocAI Scanner (<code>com.ApexCreator.localaiscanner</code>)
+    </p>
+
+    <div class="nav-links">
+      Related document: <a href="./terms-of-service.html">Terms of Service</a>
+    </div>
+
+    <footer>&copy; 2026 Apex Creators. All rights reserved.</footer>
+  </main>
+</body>
+</html>
